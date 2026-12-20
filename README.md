@@ -43,7 +43,7 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/swarm-ru.png" alt="Ncodex v2.0.0 — Командный центр Роя" width="780"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/ncodex-demo.gif" alt="Ncodex v2.0.0 — Live Demo (Swarm 2.0, Settings, 3D Web)" width="780"></a>
 </p>
 
 <p align="center">
