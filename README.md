@@ -1,77 +1,121 @@
 <p align="center">
-  <a href="https://ghostnever-lkm.github.io/">🌐 Портфолио</a> ·
-  <a href="https://github.com/GhosTnever-lkm/ncodex">⚡ Ncodex</a> ·
-  <a href="https://github.com/GhosTnever-lkm?tab=repositories">Все репозитории</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="GhosTnever — Local-first AI tools, MCP bridges and Release QA" src="./assets/banner-dark.svg" width="100%">
+  </picture>
 </p>
 
-<h1 align="center">Привет, я GhosTnever 👋</h1>
-
-<p align="center"><strong>Создаю локальные AI-инструменты, MCP-мосты и QA-утилиты для разработчиков и авторов модов.</strong></p>
-
-<p align="center">Мой главный проект — <strong>Ncodex</strong>: универсальный MCP-мост, который подключает любой ИИ-клиент (ChatGPT, Claude, Gemini, Notion AI, Cursor) к компьютеру, с панелью на 12 языках, командным центром Роя агентов и единым Windows-установщиком.</p>
-
 <p align="center">
-  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/latest"><img src="https://img.shields.io/github/v/release/GhosTnever-lkm/ncodex?label=Ncodex" alt="Последний релиз Ncodex"></a>
-  <a href="https://github.com/GhosTnever-lkm/ncodex/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/GhosTnever-lkm/ncodex/ci.yml?label=CI" alt="Статус CI Ncodex"></a>
-  <a href="https://github.com/GhosTnever-lkm/ncodex/blob/main/LICENSE"><img src="https://img.shields.io/github/license/GhosTnever-lkm/ncodex" alt="Лицензия Ncodex"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://img.shields.io/badge/⚡_Flagship-Ncodex_v2.0.0-4f8cff?style=for-the-badge" alt="Flagship: Ncodex v2.0.0"></a>
+  <a href="https://ghostnever-lkm.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-ghostnever--lkm.github.io-0d9488?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://github.com/GhosTnever-lkm?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-75-6366f1?style=for-the-badge" alt="75 public repos"></a>
 </p>
 
-## Главный проект · Ncodex v2.0.0
-
-Универсальный мост **Custom MCP** между облачными или локальными ИИ-клиентами и твоим ПК (Windows, Linux, macOS). Ядро работает на чистой стандартной библиотеке Python 3.10+, без лишних `pip`-зависимостей, а на Windows поставляется единым `.exe` (`13.32 МБ`) с встроенным Python 3.12, нативным приложением Rust/WebView2 и оверлеем Skydive Overlay 2.0.
-
-- **Рой 2.0 (Command Center)**: координация нескольких моделей ИИ одновременно (Командир + Исполнители + пул read-only суб-агентов), DAG-задачи, файловые замки и обход узлов пунктирными связями.
-- **До 70% экономии токенов**: переключаемые профили инструментов MCP (`all`, `code`, `swarm`, `desktop`, `cad`).
-- **12 языков интерфейса**: EN, RU, UK, DE, FR, ES, PT-BR, PL, TR, ZH-CN, JA, KO (+ автовыбор по системе) в панели, трее и установщике.
-- **5 режимов туннеля**: `cloudflared`, `ngrok`, свой WebSocket `relay` (Render/Docker/VPS), именованный Cloudflare Tunnel и локальный режим.
-
-**Попробовать:** [исходный код](https://github.com/GhosTnever-lkm/ncodex) · [релиз v2.0.0](https://github.com/GhosTnever-lkm/ncodex/releases/tag/v2.0.0) · [скачать Windows `.exe`](https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/Ncodex-Setup-2.0.0-x64.exe) · [Linux `.tar.gz`](https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-linux.tar.gz) · [macOS `.tar.gz`](https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-macos.tar.gz) · [SHA-256](https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/SHA256SUMS.txt)
-
 <p align="center">
-  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/swarm-ru.png" alt="Командный центр Роя Ncodex v2.0.0" width="760"></a>
+  <strong>Делаю практичные локальные инструменты без лишних зависимостей:</strong><br>
+  MCP-мосты для ИИ-агентов, нативные утилиты на Rust/Python, QA-сканеры и проверки для GitHub Actions.
 </p>
 
 ---
 
-## Другие проекты · ModRelease Studio и QA для модов Paradox
+## ⚡ Главный проект · [Ncodex v2.0.0](https://github.com/GhosTnever-lkm/ncodex)
 
-Проверь папку или ZIP мода до публикации. Сканер **ModRelease Studio** выявляет проблемы упаковки, метаданных, локализации и известные шаблоны секретов; сравнивает сборки и формирует отчёт для исправления находок.
-
-**Попробовать:** [страница проекта](https://ghostnever-lkm.github.io/modrelease-studio/) · [исходный код](https://github.com/GhosTnever-lkm/modrelease-studio) · [релиз v0.3.92](https://github.com/GhosTnever-lkm/modrelease-studio/releases/tag/v0.3.92) · [скачать ZIP](https://github.com/GhosTnever-lkm/modrelease-studio/releases/download/v0.3.92/ModRelease-Studio-v0.3.92.zip) · [SHA-256](https://github.com/GhosTnever-lkm/modrelease-studio/releases/download/v0.3.92/ModRelease-Studio-v0.3.92.zip.sha256)
-
-<p align="center">
-  <a href="https://ghostnever-lkm.github.io/modrelease-studio/"><img src="https://raw.githubusercontent.com/GhosTnever-lkm/modrelease-studio/v0.3.92/docs/demo.png" alt="Пример отчёта ModRelease Studio с результатами проверки мода" width="760"></a>
+<p>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/latest"><img src="https://img.shields.io/github/v/release/GhosTnever-lkm/ncodex?style=flat-square&label=release&color=34d399" alt="Ncodex Release"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/GhosTnever-lkm/ncodex/ci.yml?style=flat-square&label=CI" alt="Ncodex CI"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/blob/main/LICENSE"><img src="https://img.shields.io/github/license/GhosTnever-lkm/ncodex?style=flat-square&color=3b82f6" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-6366f1?style=flat-square" alt="Platforms">
+  <img src="https://img.shields.io/badge/i18n-12%20languages-f59e0b?style=flat-square" alt="12 languages">
 </p>
 
-### Быстрый старт (ModRelease Studio)
+Универсальный мост **Custom MCP**, который подключает **ChatGPT, Claude, Gemini, Notion AI и Cursor** напрямую к компьютеру. Ядро написано на чистой стандартной библиотеке **Python 3.10+** (`0` pip-пакетов), а для Windows собирается единый установщик (`13.32 МБ`) с встроенным Python 3.12, нативным окном **Rust/WebView2** (`594 КБ`) и **Skydive Overlay 2.0** (`291 КБ`).
 
-```bash
-python -m pip install "modrelease-studio @ git+https://github.com/GhosTnever-lkm/modrelease-studio.git@v0.3.92"
-modrelease scan ./my-mod --md-out report.md --json-out report.json
-```
+<table>
+  <tr>
+    <td width="50%"><strong>🐝 Рой 2.0 (Command Center)</strong><br>Командир, Исполнители и пул read-only суб-агентов, DAG-задачи, файловые замки и обход узлов связями.</td>
+    <td width="50%"><strong>📉 До −70% токенов на шаг</strong><br>Профили инструментов MCP (<code>all</code>, <code>code</code>, <code>swarm</code>, <code>desktop</code>, <code>cad</code>) и умное сжатие логов.</td>
+  </tr>
+  <tr>
+    <td width="50%"><strong>🌐 12 языков из коробки</strong><br>EN, RU, UK, DE, FR, ES, PT-BR, PL, TR, ZH-CN, JA, KO (+ Auto) в UI, Настройках, трее и установщике.</td>
+    <td width="50%"><strong>🔒 5 режимов туннеля + приватность</strong><br><code>cloudflared</code>, <code>ngrok</code>, свой WSS <code>relay</code>, локальный режим. Панель строго на <code>127.0.0.1</code>, без телеметрии.</td>
+  </tr>
+</table>
 
-## Связанные инструменты
+<p align="center">
+  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/swarm-ru.png" alt="Ncodex v2.0.0 — Командный центр Роя" width="780"></a>
+</p>
 
-| Инструмент | Для чего нужен | Код и версия |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/settings-connect.png" alt="Ncodex Settings and 12-language selector" width="384">
+  <img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/web3d.png" alt="Ncodex 3D Tool Web" width="384">
+</p>
+
+<p align="center">
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/Ncodex-Setup-2.0.0-x64.exe"><img src="https://img.shields.io/badge/⬇_Windows_EXE-13.32_MB-2563eb?style=for-the-badge" alt="Download Windows EXE"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-linux.tar.gz"><img src="https://img.shields.io/badge/⬇_Linux-tar.gz-0f766e?style=for-the-badge" alt="Download Linux"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-macos.tar.gz"><img src="https://img.shields.io/badge/⬇_macOS-tar.gz-334155?style=for-the-badge" alt="Download macOS"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/SHA256SUMS.txt"><img src="https://img.shields.io/badge/SHA--256-checksums-475569?style=for-the-badge" alt="SHA-256"></a>
+</p>
+
+---
+
+## 🗂 Направления и избранные проекты
+
+### 1. AI, MCP и разработка
+| Проект | Описание |
+|:--|:--|
+| **[ncodex](https://github.com/GhosTnever-lkm/ncodex)** | Флагманский MCP-мост (Windows/Linux/macOS), Рой 2.0, 12 языков, Rust-оболочка и оверлей |
+| **[release-checklist](https://github.com/GhosTnever-lkm/release-checklist)** | Проверки готовности к релизу с опорой на доказательства |
+| **[ci-failure-guide](https://github.com/GhosTnever-lkm/ci-failure-guide)** | Разбор падений CI/сборок/тестов с практическими шагами исправления |
+| **[repo-onboarding](https://github.com/GhosTnever-lkm/repo-onboarding)** | Архитектурные обзоры незнакомых репозиториев |
+
+### 2. QA-экосистема для игровых модов
+| Проект | Описание |
+|:--|:--|
+| **[modrelease-studio](https://github.com/GhosTnever-lkm/modrelease-studio)** | Локальный preflight-сканер модов и ZIP-архивов перед публикацией |
+| **[modrelease-studio-action](https://github.com/GhosTnever-lkm/modrelease-studio-action)** | GitHub Action для автоматической проверки модов в CI |
+| **[paradox-mod-quality-gate](https://github.com/GhosTnever-lkm/paradox-mod-quality-gate)** | Единый quality gate для модов Paradox (`ModRelease Studio` + `Workbench`) |
+| **[paradox-mod-workbench](https://github.com/GhosTnever-lkm/paradox-mod-workbench)** | Анализ конфликтов, зависимостей, локализации и Clausewitz-скриптов (JSON/SARIF) |
+| **[mod-threat-lens](https://github.com/GhosTnever-lkm/mod-threat-lens)** | Локальный эвристический анализ безопасности игровых модов и архивов |
+| **[bugbundle](https://github.com/GhosTnever-lkm/bugbundle)** | Генератор баг-репортов в браузере с автоочисткой секретов и путей |
+| **[clausewitz-loc-guard](https://github.com/GhosTnever-lkm/clausewitz-loc-guard)** | Проверка локализации модов Clausewitz (ключи, дубли, `§Y/§!`, BOM) |
+
+### 3. Офлайн-утилиты безопасности, Git и Windows
+| Проект | Описание |
+|:--|:--|
+| **[aegisscan-av](https://github.com/GhosTnever-lkm/aegisscan-av)** | Локальный triage-сканер файлов и ZIP-архивов |
+| **[workflowguard](https://github.com/GhosTnever-lkm/workflowguard)** | Офлайн-аудит безопасности GitHub Actions workflows |
+| **[dockerfile-lint](https://github.com/GhosTnever-lkm/dockerfile-lint)** · **[dotenv-check](https://github.com/GhosTnever-lkm/dotenv-check)** | Проверки гигиены `Dockerfile` и `.env` (без вывода секретов, Python stdlib) |
+| **[todo-scan](https://github.com/GhosTnever-lkm/todo-scan)** · **[commitcraft](https://github.com/GhosTnever-lkm/commitcraft)** | Контроль `TODO/FIXME` в CI и генерация читаемых changelog из Git |
+| **[csv-merge-review](https://github.com/GhosTnever-lkm/csv-merge-review)** · **[sqlite-schema-lens](https://github.com/GhosTnever-lkm/sqlite-schema-lens)** | Трёхсторонний merge CSV и сравнение схем SQLite |
+| **[frameforge](https://github.com/GhosTnever-lkm/frameforge)** | Откатываемые настройки Windows-игр с бенчмарками времени кадра |
+
+---
+
+## 🛠 Стек
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+## ✅ Живой статус CI
+
+| Репозиторий | CI | Последний релиз |
 |:--|:--|:--|
-| **ModRelease Gate** | Запускает проверку в GitHub Actions, показывает находки в журнале и сохраняет отчёты как артефакты workflow. | [Код](https://github.com/GhosTnever-lkm/modrelease-studio-action) · [v1.0.73](https://github.com/GhosTnever-lkm/modrelease-studio-action/releases/tag/v1.0.73) |
-| **Paradox Mod Quality Gate** | Объединяет проверки ModRelease Studio и Paradox Mod Workbench в единый preflight для модов Paradox. | [Код](https://github.com/GhosTnever-lkm/paradox-mod-quality-gate) · [v1.0.79](https://github.com/GhosTnever-lkm/paradox-mod-quality-gate/releases/tag/v1.0.79) |
-| **Paradox Mod Workbench** | Локально исследует конфликты и зависимости модпака, таблицы локализации и Clausewitz-скрипты; экспортирует текстовые, JSON и SARIF-отчёты. | [Код](https://github.com/GhosTnever-lkm/paradox-mod-workbench) · [v0.2.14](https://github.com/GhosTnever-lkm/paradox-mod-workbench/releases/tag/v0.2.14) |
+| **[ncodex](https://github.com/GhosTnever-lkm/ncodex)** | [![CI](https://img.shields.io/github/actions/workflow/status/GhosTnever-lkm/ncodex/ci.yml?style=flat-square&label=CI)](https://github.com/GhosTnever-lkm/ncodex/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/GhosTnever-lkm/ncodex?style=flat-square&label=release)](https://github.com/GhosTnever-lkm/ncodex/releases/latest) |
+| **[modrelease-studio](https://github.com/GhosTnever-lkm/modrelease-studio)** | [![CI](https://img.shields.io/github/actions/workflow/status/GhosTnever-lkm/modrelease-studio/preflight.yml?style=flat-square&label=CI)](https://github.com/GhosTnever-lkm/modrelease-studio/actions/workflows/preflight.yml) | [![Release](https://img.shields.io/github/v/release/GhosTnever-lkm/modrelease-studio?style=flat-square&label=release)](https://github.com/GhosTnever-lkm/modrelease-studio/releases/latest) |
+| **[modrelease-studio-action](https://github.com/GhosTnever-lkm/modrelease-studio-action)** | [![CI](https://img.shields.io/github/actions/workflow/status/GhosTnever-lkm/modrelease-studio-action/ci.yml?style=flat-square&label=CI)](https://github.com/GhosTnever-lkm/modrelease-studio-action/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/GhosTnever-lkm/modrelease-studio-action?style=flat-square&label=release)](https://github.com/GhosTnever-lkm/modrelease-studio-action/releases/latest) |
+| **[paradox-mod-quality-gate](https://github.com/GhosTnever-lkm/paradox-mod-quality-gate)** | [![CI](https://img.shields.io/github/actions/workflow/status/GhosTnever-lkm/paradox-mod-quality-gate/ci.yml?style=flat-square&label=CI)](https://github.com/GhosTnever-lkm/paradox-mod-quality-gate/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/GhosTnever-lkm/paradox-mod-quality-gate?style=flat-square&label=release)](https://github.com/GhosTnever-lkm/paradox-mod-quality-gate/releases/latest) |
+| **[paradox-mod-workbench](https://github.com/GhosTnever-lkm/paradox-mod-workbench)** | [![CI](https://img.shields.io/github/actions/workflow/status/GhosTnever-lkm/paradox-mod-workbench/ci.yml?style=flat-square&label=CI)](https://github.com/GhosTnever-lkm/paradox-mod-workbench/actions/workflows/ci.yml) | [![Release](https://img.shields.io/github/v/release/GhosTnever-lkm/paradox-mod-workbench?style=flat-square&label=release)](https://github.com/GhosTnever-lkm/paradox-mod-workbench/releases/latest) |
 
-## Как связаны QA-проекты
-
-```text
-ModRelease Studio → ModRelease Gate в GitHub Actions
-        └──────────→ Paradox Mod Quality Gate
-                         └── ModRelease Studio + Paradox Mod Workbench
-```
-
-## Проверка изменений (CI)
-
-- [CI Ncodex](https://github.com/GhosTnever-lkm/ncodex/actions/workflows/ci.yml)
-- [CI ModRelease Studio](https://github.com/GhosTnever-lkm/modrelease-studio/actions/workflows/preflight.yml)
-- [CI ModRelease Gate](https://github.com/GhosTnever-lkm/modrelease-studio-action/actions/workflows/ci.yml)
-- [CI Paradox Mod Quality Gate](https://github.com/GhosTnever-lkm/paradox-mod-quality-gate/actions/workflows/ci.yml)
-- [CI Paradox Mod Workbench](https://github.com/GhosTnever-lkm/paradox-mod-workbench/actions/workflows/ci.yml)
-
-Больше моих работ — в [репозиториях GitHub](https://github.com/GhosTnever-lkm?tab=repositories) и на [сайте-портфолио](https://ghostnever-lkm.github.io/).
+<p align="center">
+  <sub>Больше проектов — на <a href="https://ghostnever-lkm.github.io/">сайте-портфолио</a> и в списке <a href="https://github.com/GhosTnever-lkm?tab=repositories">всех 75 репозиториев</a>.</sub>
+</p>
