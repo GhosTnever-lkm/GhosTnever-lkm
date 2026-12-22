@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://img.shields.io/badge/⚡_Flagship-Ncodex_v2.0.0-4f8cff?style=for-the-badge" alt="Flagship: Ncodex v2.0.0"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://img.shields.io/badge/⚡_Flagship-Ncodex_v2.2.0-4f8cff?style=for-the-badge" alt="Flagship: Ncodex v2.2.0"></a>
   <a href="https://ghostnever-lkm.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-ghostnever--lkm.github.io-0d9488?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://github.com/GhosTnever-lkm?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-75-6366f1?style=for-the-badge" alt="75 public repos"></a>
 </p>
@@ -19,7 +19,7 @@
 
 ---
 
-## ⚡ Главный проект · [Ncodex v2.0.0](https://github.com/GhosTnever-lkm/ncodex)
+## ⚡ Главный проект · [Ncodex v2.2.0](https://github.com/GhosTnever-lkm/ncodex)
 
 <p>
   <a href="https://github.com/GhosTnever-lkm/ncodex/releases/latest"><img src="https://img.shields.io/github/v/release/GhosTnever-lkm/ncodex?style=flat-square&label=release&color=34d399" alt="Ncodex Release"></a>
@@ -29,7 +29,7 @@
   <img src="https://img.shields.io/badge/i18n-12%20languages-f59e0b?style=flat-square" alt="12 languages">
 </p>
 
-Универсальный мост **Custom MCP**, который подключает **ChatGPT, Claude, Gemini, Notion AI и Cursor** напрямую к компьютеру. Ядро написано на чистой стандартной библиотеке **Python 3.10+** (`0` pip-пакетов), а для Windows собирается единый установщик (`13.32 МБ`) с встроенным Python 3.12, нативным окном **Rust/WebView2** (`594 КБ`) и **Skydive Overlay 2.0** (`291 КБ`).
+Универсальный мост **Custom MCP**, который подключает **ChatGPT, Claude, Gemini, Notion AI и Cursor** напрямую к компьютеру. Ядро написано на чистой стандартной библиотеке **Python 3.10+** (`0` pip-пакетов), а для Windows собирается единый установщик (`14.67 МБ`) с встроенным Python 3.12, нативным окном **Rust/WebView2** (`600 КБ`, синхронизация темы DWM) и **Skydive Overlay 2.0** (`291 КБ`). Пресеты **Antigravity / Codex / Claude**, палитра `Ctrl+K` и офлайн-просмотрщик **Sculta 3D Studio** (`.stl`/`.obj`/`.glb`).
 
 <table>
   <tr>
@@ -43,7 +43,7 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/ncodex-demo.gif" alt="Ncodex v2.0.0 — Live Demo (Swarm 2.0, Settings, 3D Web)" width="780"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex"><img src="https://raw.githubusercontent.com/GhosTnever-lkm/ncodex/main/docs/images/ncodex-demo.gif" alt="Ncodex v2.2.0 — Live Demo (Swarm 2.0, Settings, 3D Web)" width="780"></a>
 </p>
 
 <p align="center">
@@ -52,10 +52,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/Ncodex-Setup-2.0.0-x64.exe"><img src="https://img.shields.io/badge/⬇_Windows_EXE-13.32_MB-2563eb?style=for-the-badge" alt="Download Windows EXE"></a>
-  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-linux.tar.gz"><img src="https://img.shields.io/badge/⬇_Linux-tar.gz-0f766e?style=for-the-badge" alt="Download Linux"></a>
-  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-macos.tar.gz"><img src="https://img.shields.io/badge/⬇_macOS-tar.gz-334155?style=for-the-badge" alt="Download macOS"></a>
-  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/SHA256SUMS.txt"><img src="https://img.shields.io/badge/SHA--256-checksums-475569?style=for-the-badge" alt="SHA-256"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.2.0/Ncodex-Setup-2.2.0-x64.exe"><img src="https://img.shields.io/badge/⬇_Windows_EXE-14.67_MB-2563eb?style=for-the-badge" alt="Download Windows EXE"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.2.0/ncodex-2.2.0-linux.tar.gz"><img src="https://img.shields.io/badge/⬇_Linux-tar.gz-0f766e?style=for-the-badge" alt="Download Linux"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.2.0/ncodex-2.2.0-macos.tar.gz"><img src="https://img.shields.io/badge/⬇_macOS-tar.gz-334155?style=for-the-badge" alt="Download macOS"></a>
+  <a href="https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.2.0/SHA256SUMS.txt"><img src="https://img.shields.io/badge/SHA--256-checksums-475569?style=for-the-badge" alt="SHA-256"></a>
 </p>
 
 ---
